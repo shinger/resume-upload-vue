@@ -63,7 +63,7 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
-@media (max-width: 1200px) {
+/* @media (max-width: 1200px) {
   :root {
     --unit-vw: calc(105vw / 1920);
     --unit-vh: calc(105vh / 1080);
@@ -82,5 +82,5 @@ button:focus-visible {
     --unit-vw: calc(180vw / 1920);
     --unit-vh: calc(180vh / 1080);
   }
-}
+} */
 
